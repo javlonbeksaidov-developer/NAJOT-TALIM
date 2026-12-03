@@ -101,3 +101,4 @@ Bu repository kurs davomida yozilgan kodlar, amaliy mashg'ulotlar, uy vazifalari
 | 73 | lesson73 | Django Fremwork | Practice. Market POS project | 25.11.2026 |
 | 74 | lesson74 | Django Fremwork | Practice. Market POS project | 27.11.2026 |
 | 75 | lesson75 | Django Fremwork | Practice. Market POS project | 30.11.2026 |
+| 76 | lesson76 | Django Fremwork | API. REST APIga kirish | 02.12.2026 |
