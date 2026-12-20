@@ -107,3 +107,5 @@ Bu repository kurs davomida yozilgan kodlar, amaliy mashg'ulotlar, uy vazifalari
 | 79 | lesson79 | Django Rest Fremwork | APIView, ListAPIView, CreateAPIView, UpdateAPIView, DestroyAPIView | 11.12.2026 |
 | 80 | lesson80 | Django Rest Fremwork | APIView, ListAPIView, CreateAPIView, UpdateAPIView, DestroyAPIView | 14.12.2026 |
 | 81 | lesson81 | Django Rest Fremwork | Practice. serializer & generic View | 16.12.2026 |
+| 82 | lesson82 | - | - | 21.12.2026 |
+| 83 | lesson83 | - | - | 23.12.2026 |
