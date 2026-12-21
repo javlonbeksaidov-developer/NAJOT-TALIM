@@ -1,0 +1,1 @@
+https://github.com/javlonbeksaidov-developer/DJANGO/tree/main/django-projects/market-pos-api
