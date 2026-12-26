@@ -22,6 +22,14 @@ Bu repository kurs davomida yozilgan kodlar, amaliy mashg'ulotlar, uy vazifalari
 
 ---
 
+## 🎓 Education & Certification
+
+| Name | Education Center | Course | Start Date | End Date | Certificate ID |
+|:---|:---|:---:|:---:|:---:|:---|
+| Javlonbek Saidov | Najot Ta'lim | Backend Python | 2026-05-11 | — | — |
+
+---
+
 # 📖 Lessons Table
 
 | № | Folder | Lesson Topic | Description | Date |
